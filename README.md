@@ -1,6 +1,6 @@
 # Hey There! 👋
 <p align="center">
-   <b>I am a developer from Russia. I am creating Minecraft servers, plugins, bots and websites (frontend and backend). <a href="https://oarer.space">My site</a></b>
+   <b>I am a developer from Russia. I am creating Minecraft servers, plugins, bots and websites (frontend and backend). <a href="https://oarer.fun">My site</a></b>
 </p>
 <p align="center">
    <a>
