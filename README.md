@@ -17,7 +17,7 @@
 </p>
 <p align="center">
     <a href="https://skill-icons-builder.vercel.app/">
-      <img src="https://skillicons.dev/icons?i=cloudflare,discord,discordjs,docker,elysia,github,git,githubactions,linux,py,react,rust,tailwind,unity,ts,vercel,visualstudio,prisma,bun,css,nextjs,nodejs,vscode,postgresql&center=true&perline=8" />
+      <img src="https://skillicons.dev/icons?i=cloudflare,discordjs,docker,elysia,git,linux,py,react,tailwind,ts,prisma,bun,css,nextjs,vscode,postgresql&center=true&perline=8" />
     </a>
   </p>
 
